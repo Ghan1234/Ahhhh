@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surprise Sound</title>
+</head>
+<body onclick="playSound()">
+<script>
+function playSound() {
+  var audio = new Audio('YOUR_AUDIO_LINK_HERE.mp3');
+  audio.play();
+}
+</script>
+<h1>Tap anywhere!</h1>
+</body>
+</html>
